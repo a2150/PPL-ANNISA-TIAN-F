@@ -1,0 +1,35 @@
+body {
+    background-color: #f5f7fa;
+    font-family: "Poppins", sans-serif;
+}
+h2 {
+    font-weight: 600;
+    color: #2b4c7e;
+}
+.navbar {
+    background-color: #2b4c7e !important;
+}
+.navbar-brand {
+    color: white !important;
+    font-weight: bold;
+}
+.container {
+    max-width: 900px;
+}
+.btn-primary {
+    background-color: #2b4c7e;
+    border-color: #2b4c7e;
+}
+.btn-primary:hover {
+    background-color: #1f3a66;
+}
+.table th {
+    background-color: #2b4c7e;
+    color: white;
+}
+.alert {
+    border-radius: 10px;
+}
+form label {
+    font-weight: 500;
+}
